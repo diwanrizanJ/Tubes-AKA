@@ -1,4 +1,4 @@
-# Analisis Kompleksitas Algoritma Iteratif dan Rekursif  
+# Kompleksitas Algoritma Iteratif dan Rekursif  
 ## Perhitungan Deret Geometri Berbasis PHP
 
 ## 📌 Deskripsi Proyek
