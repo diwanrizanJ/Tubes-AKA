@@ -10,12 +10,10 @@ Aplikasi dikembangkan berbasis web dan menyediakan antarmuka untuk memasukkan pa
 ---
 
 ##  Anggota Kelompok
-- **Pangeran Clevario Decaesario** (103012400148)  
-- **Raihan Wendra Baswara** (103012400330)  
-- **Achmad Raffa Adhiyaksa** (103012400200)  
+- **Diwan Rizan Janadifa** (103012400315)  
 
 Fakultas Informatika  
-Telkom University, 2025
+Telkom University, 2026
 
 ---
 
