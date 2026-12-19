@@ -110,4 +110,4 @@ Buka browser dan akses:
 
 bash
 Copy code
-http://localhost:8000/tubesAKA.php
+http://localhost:8000/index.php
